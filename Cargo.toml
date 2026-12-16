@@ -1,0 +1,18 @@
+[package]
+name = "ara747"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 747 Build Reprodutível — mesmo código, mesmo binário, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara747"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara747"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
