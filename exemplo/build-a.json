@@ -1,0 +1,29 @@
+{
+  "nome": "loja-api build A (runner-01)",
+  "arquivos": [
+    {
+      "nome": "src/main.rs",
+      "conteudo": "fn main() { println!(\"loja-api 1.4.2\"); }\n",
+      "modificado_em": "2026-12-16T08:14:31-03:00",
+      "modo": "100644"
+    },
+    {
+      "nome": "src/pedidos.rs",
+      "conteudo": "pub fn total(itens: &[f64]) -> f64 { itens.iter().sum() }\n",
+      "modificado_em": "2026-12-16T08:14:31-03:00",
+      "modo": "100644"
+    },
+    {
+      "nome": "assets/logo.txt",
+      "conteudo": "LOJA-API\n",
+      "modificado_em": "2026-12-16T08:14:32-03:00",
+      "modo": "100644"
+    },
+    {
+      "nome": "README.md",
+      "conteudo": "# loja-api\nAPI de pedidos.\n",
+      "modificado_em": "2026-12-16T08:14:32-03:00",
+      "modo": "100644"
+    }
+  ]
+}
